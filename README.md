@@ -1,13 +1,28 @@
-# SeaBubbles Hawaii — Responsive Layout with CSS Flexbox
+# SeaBubbles Hawaii
 
-Fork https://github.com/MarkleyClassroom-CIS130/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox into a personal GitHub account. Clone the fork from the command line, open the folder in VS Code, and follow the expandable Canvas lesson. The lesson gives the Git commands, including a commit at the end of each part and a final push.
+**Name:** Joseph Medeiros
+**Course:** CIS 130 Web Site Development I
 
-Open index.html in a browser or a local preview. The initial stacked layout and oversized image are intentional. The starter supplies semantic HTML, content, local assets, and basic visual styles. It intentionally omits the layout, responsive image sizing, media queries, CDN link, and remaining icons. These are added step by step during the lab: type the supplied code, read each explanation, and check the result before continuing.
+## Description
 
-Targets: four cards at 992px (large), two at 768px (medium), and one at 576px (small); also test 375px (extra small) and 1200px (extra large). Navigation and footer stay usable at every width, card actions align, the hero stays proportional and full width, and the Step 3 icons appear with visible text labels. Source order stays meaningful. Grid, floats, positioning, and frameworks are not used in place of the assigned Flexbox work.
+A website for a dive company in Hawaii where I built the responsive layout with CSS Flexbox. The course cards go from one per row on a phone to two at 768 pixels and four at 992 pixels, using `flex-basis` and `flex-grow`, and the card buttons line up along the bottom of each row. Font Awesome icons sit next to visible text labels. This started from my instructor's starter files, forked from the class repo.
 
-Commit and push after each milestone. Submit the fork URL in Canvas. Include screenshots at 992, 768, and 576 CSS pixels and a REFLECTION.md describing two property experiments, the breakpoint choices, and one bug that was resolved. If Canvas has no URL submission box, follow the instructor's submission directions.
+## Live Site
 
-The honu JPG is supplied by the instructor. The sample PDF, "Read Between the Tides," is fictional classroom content, not a usable legal waiver. Font Awesome requires an Internet connection.
+https://yourlocaldundee.github.io/Starter-SeaBubbles-Hawaii-Dive-in-with-Flexbox/
 
-The HTML is indented for reading. One decorative water icon is included in the brand as the Step 2 example; it appears after the CDN stylesheet is added in Step 1. The remaining icons are added in Step 3, and the PDF link in Step 14.
+## Screenshots
+
+| Width | Screenshot |
+|---|---|
+| 576 pixels | [seabubbles-576px.png](screenshots/seabubbles-576px.png) |
+| 768 pixels | [seabubbles-768px.png](screenshots/seabubbles-768px.png) |
+| 992 pixels | [seabubbles-992px.png](screenshots/seabubbles-992px.png) |
+
+## Reflection
+
+[REFLECTION.md](REFLECTION.md) covers my experiments with `justify-content` and `align-items`, how `flex-basis` differs from a card's final size, the media query bug I fixed, and why I chose the breakpoints.
+
+## Credits
+
+The honu photo was supplied by my instructor. The sample PDF is fictional classroom content, not a real liability waiver.
